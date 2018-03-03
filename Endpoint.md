@@ -9,7 +9,7 @@ Host: localhost:8080
 
 **Get item.**
 ~~~~
-GET /items/${id}
+GET /items/{id}
 Host: localhost:8080
 ~~~~
 
