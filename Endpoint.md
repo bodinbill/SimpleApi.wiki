@@ -26,7 +26,7 @@ Content-Type: application/json
 }
 ~~~~
 
-**Update item**
+**Update item.**
 ~~~~
 POST /items/{id}
 Host: localhost:8080
@@ -39,7 +39,7 @@ Content-Type: application/json
 }
 ~~~~
 
-**Delete item**
+**Delete item.**
 ~~~~
 POST /items/{id}
 Host: localhost:8080
